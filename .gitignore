@@ -1,0 +1,8 @@
+# Dependências
+node_modules/
+
+# Arquivos sensíveis
+server/*.json
+.env
+.env.*
+firebase-key.json
